@@ -1,0 +1,15 @@
+.input-detail{
+  grid-template-columns: repeat(3, 1fr) 70px;
+}
+
+.notificationAllowed{
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+@media(max-width: 619px){
+  .input-detail{
+    grid-template-columns: 150px;
+    gap: 15px;
+  }
+}

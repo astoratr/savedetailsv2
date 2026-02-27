@@ -1,0 +1,132 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  padding: 70px 15px 0 15px;
+  background-color: aliceblue;
+}
+
+h1{
+  margin: 0;
+  margin-bottom: 15px;
+  text-align: center;
+  color: green;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 3px;
+  font-style: italic;
+}
+
+a{
+  text-decoration: none;
+}
+
+.green{
+  background-color: green;
+}
+
+.red{
+  background-color: darkred;
+}
+
+.js-input-detail{
+  display: none;
+}
+
+.input-detail{
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  margin-top: -5px;
+  margin-bottom: 5px;
+}
+
+.input-detail select,
+.input-detail input{
+  height: 90%;
+  min-width: 15px;
+  padding: 3.5px 10px;
+  border: 1px solid rgb(177, 164, 164);
+  border-radius: 3px;
+  outline-color: green;
+}
+
+
+.details{
+  border-bottom: 1.5px solid rgb(223, 221, 221);
+  display: grid;
+  grid-template-columns: 400px;
+  gap: 10px;
+  padding: 10px 5px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.details_number{
+  position: absolute;
+  right: 10px;
+  bottom: 60px;
+}
+
+.details span{
+  font-weight: normal;
+}
+
+.details input,
+.details select{
+  padding: 5px 8px;
+  border-radius: 5px;
+  border: 1px solid rgb(175, 172, 172);
+  outline-color: green;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.6);
+  max-width: 135px;
+  font-size: 1.15rem;
+}
+
+button{
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  outline-color: transparent;
+  max-width: 150px;
+  padding: 8px 13px;
+  font-size: 1rem;
+}
+
+button:hover{
+  opacity: 0.7;
+  overflow: visible;
+}
+
+.input-vis{
+  display: initial;
+}
+
+.displayNone{
+  display: none;
+}
+
+@media(min-width: 800px){
+  main{
+    margin-left: 270px;
+  }
+}
+
+@media (max-width: 619px){
+  h1{
+    font-size: 1.4rem;
+  }
+
+  .details_tools button{
+    font-size: 0.8rem;
+  }
+}

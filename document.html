@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Style/header.css">
+    <link rel="stylesheet" href="Style/navbar.css">
+    <link rel="stylesheet" href="Style/body.css">
+    <link rel="stylesheet" href="Style/document.css">
+    <link rel="shortcut icon" href="Image/documents.png" type="image/x-icon">
+  </head>
+  <body>
+    <header class="js-header"></header>
+    <nav class="js-navbar"></nav>
+    <main>
+      <h1>Documents:</h1>
+
+      <div class="js-input-detail">
+        <div class="input-detail">
+          <input type="text" placeholder="Name" class="name">
+          <input type="file" class="file">
+          <input type="text" style="pointer-events: none;" placeholder="Doc. Name (Auto)" class="fileName">
+          <input type="text" style="pointer-events: none;" placeholder="Doc. Size (Auto)" class="fileSize">
+          <button class="green js-update-detail">Add</button>
+        </div>
+      </div>
+
+      <div class="js-details container"></div>
+    </main>
+
+    <script type="module" src="Script/document.js"></script>
+  </body>
+</html>

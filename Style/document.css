@@ -1,0 +1,10 @@
+.input-detail{
+  grid-template-columns: repeat(4, 1fr) 70px;
+}
+
+@media(max-width: 619px){
+  .input-detail{
+    grid-template-columns: 150px;
+    gap: 15px;
+  }
+}

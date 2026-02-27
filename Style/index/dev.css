@@ -1,0 +1,39 @@
+@media (max-width: 619px){
+  .dev_detail span{
+    font-size: 1.1rem;
+  }
+
+  .dev_profile{
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
+
+.dev_profile{
+  display: flex;
+  align-items: center;
+  color: green;
+  font-size: 1.55rem;
+}
+
+.dev_detail span{
+  color: black;
+  opacity: 0.5;
+  font-size: 1.2rem;
+  font-style: italic;
+  letter-spacing: 0.5px;
+}
+
+p{
+  display: flex;
+  gap: 5px;
+}
+
+ul{
+  margin: 0;
+}
+
+li{
+  list-style-type: disc;
+}

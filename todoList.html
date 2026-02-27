@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="Style/header.css">
+    <link rel="stylesheet" href="Style/navbar.css">
+    <link rel="stylesheet" href="Style/body.css">
+    <link rel="stylesheet" href="Style/todoList.css">
+    <link rel="shortcut icon" href="Image/transaction-history.png" type="image/x-icon">
+  </head>
+  <body>
+    <header class="js-header"></header>
+    <nav class="js-navbar"></nav>
+    <main>
+      <h1>ToDo List:</h1>
+
+      <div class="js-input-detail">
+        <div class="input-detail">
+          <input type="text" placeholder="ToDo Name" class="name">
+          <input type="date" placeholder="Todo Date" class="date">
+          <input type="time" placeholder="Todo Time" class="time">
+          <button class="green js-update-detail">Add</button>
+        </div>
+      </div>
+
+      <div class="js-details container"></div>
+    
+      <p class="js-allowNotify"> <input type="checkbox" class='js-enable-notification'> Allow Notification *</p>
+    </main>
+
+    <script type="module" src="Script/todoList.js"></script>
+  </body>
+</html>

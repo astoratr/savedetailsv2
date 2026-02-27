@@ -1,0 +1,90 @@
+body{
+  margin: 0;
+  padding-top: 80px;
+  background-color: aliceblue;
+}
+
+li{
+  list-style: none;
+}
+
+a{
+  text-decoration: none;
+  color: black;
+  display: flex;
+  gap: 5px;
+}
+
+h2, h3,  p{
+  margin: 0;
+}
+
+section{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: justify;
+  font-size: 1.35rem;
+  padding: 0 25px 0 25px;
+  margin-bottom: 15px;
+  background-color: transparent;
+  line-height: 35px;
+  height: 90vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+section h2{
+  font-size: 2rem;
+  text-align: center;
+  color: green;
+  font-weight: bold;
+}
+
+form{
+  background-color: white;
+  box-shadow: 0px 0px 15px rgba(26, 12, 12, 0.5);
+  border-radius: 5px;
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  margin-top: 15px;
+  align-self: center
+}
+
+form input,
+form textarea{
+  border-radius: 3px;
+  padding: 8px;
+  margin-top: 8px;
+  border: 1px solid rgb(145, 141, 141);
+  outline-color: green;
+  font-size: 1.05rem;
+}
+
+form button{
+  color: white;
+  padding: 8px;
+  border-radius: 8px;
+  outline-color: none;
+  background-color: green;
+  margin-top: 8px;
+  font-size: 1.05rem;
+}
+
+@media (max-width: 420px){
+  .right-header a,
+  .right-header div{
+    font-size: 0.88rem;
+  }
+}
+
+@media (max-width: 619px){
+  .left-header h1{
+    display: none;
+  }
+
+  section{
+    font-size: 1.15rem;
+  }
+}
